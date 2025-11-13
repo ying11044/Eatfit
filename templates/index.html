@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的 Flask 網站</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>歡迎來到我的 Flask 頁面！</h1>
+  <p>這是我的第一個 Flask 網頁應用。</p>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
